@@ -13,9 +13,27 @@
     <div class="app-container">
 
         <header>
-        <a href="index.html">La Trastienda</a>
-        <button type="button" aria-label="Buscar">🔍</button>
-        <button type="button" aria-label="Abrir menú">☰</button>
+        <a href="index.html" class="brand">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                <circle cx="12" cy="9.5" r="2" />
+                <path d="M12 11.5v2.5" />
+            </svg>
+            La Trastienda
+        </a>
+        <button type="button" aria-label="Buscar">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+            </svg>
+        </button>
+        <button type="button" aria-label="Abrir menú" popovertarget="menu-drawer">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+        </button>
         </header>
 
         <main>
@@ -53,15 +71,19 @@
         <!-- RESUMEN -->
         <section class="card" aria-labelledby="titulo-resumen">
             <h2 id="titulo-resumen" class="card-title">Resumen</h2>
-            <dl>
-            <dt>Subtotal</dt>
-            <dd>29,89 €</dd>
-
-            <dt>Envío</dt>
-            <dd>Gratis</dd>
-
-            <dt><strong>Total</strong></dt>
-            <dd><strong>29,89 €</strong></dd>
+            <dl class="cart-summary">
+                <div>
+                    <dt>Subtotal</dt>
+                    <dd>29,89 €</dd>
+                </div>
+                <div>
+                    <dt>Envío</dt>
+                    <dd>Gratis</dd>
+                </div>
+                <div>
+                    <dt><strong>Total</strong></dt>
+                    <dd><strong>29,89 €</strong></dd>
+                </div>
             </dl>
             <a href="checkout.html" class="btn-accion">Tramitar pedido</a>
         </section>
@@ -77,5 +99,31 @@
         </nav>
 
     </div>
+
+    <aside id="menu-drawer" popover class="drawer" aria-label="Menú de navegación">
+        <div class="drawer-header">
+            <p class="brand">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                    <circle cx="12" cy="9.5" r="2" />
+                    <path d="M12 11.5v2.5" />
+                </svg>
+                La Trastienda
+            </p>
+            <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="explorar.html">Explorar catálogo</a></li>
+            <li><a href="novedades.html">Novedades</a></li>
+            <li><a href="carrito.html" aria-current="page">Mi cesta</a></li>
+            <li><a href="perfil.html">Mi perfil</a></li>
+        </ul>
+    </aside>
 </body>
 </html>

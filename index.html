@@ -13,9 +13,27 @@
     <div class="app-container">
 
         <header>
-        <a href="index.html">La Trastienda</a>
-        <button type="button" aria-label="Buscar">🔍</button>
-        <button type="button" aria-label="Abrir menú">☰</button>
+        <a href="index.html" class="brand">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                <circle cx="12" cy="9.5" r="2" />
+                <path d="M12 11.5v2.5" />
+            </svg>
+            La Trastienda
+        </a>
+        <button type="button" aria-label="Buscar">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+            </svg>
+        </button>
+        <button type="button" aria-label="Abrir menú" popovertarget="menu-drawer">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+        </button>
         </header>
 
         <main>
@@ -26,26 +44,30 @@
             <h2>Novedades</h2>
 
             <article class="card">
+            <img src="img/portada-paciente.jpg" alt="Portada de La paciente silenciosa" class="card-cover">
             <h3 class="card-title"><a href="detalle.html">La paciente silenciosa</a></h3>
             <p class="card-author">Alex Michaelides</p>
             <p class="card-price">19,90 €</p>
             </article>
 
             <article class="card">
-            <h3 class="card-title"><a href="detalle.html">La asistenta</a></h3>
             <span class="badge"></span>
+            <img src="img/portada-asistenta.jpg" alt="Portada de La asistenta" class="card-cover">
+            <h3 class="card-title"><a href="detalle.html">La asistenta</a></h3>
             <p class="card-author">Freida McFadden</p>
             <p class="card-price">18,90 €</p>
             </article>
 
             <article class="card">
-            <h3 class="card-title"><a href="detalle.html">El cuco de cristal</a></h3>
             <span class="badge">Novedad</span>
+            <img src="img/portada-cuco-cristal.jpg" alt="Portada de El cuco de cristal" class="card-cover">
+            <h3 class="card-title"><a href="detalle.html">El cuco de cristal</a></h3>
             <p class="card-author">Javier Castillo</p>
             <p class="card-price">20,90 €</p>
             </article>
 
             <article class="card">
+            <img src="img/portada-todo-arde.jpg" alt="Portada de Todo arde" class="card-cover">
             <h3 class="card-title"><a href="detalle.html">Todo arde</a></h3>
             <p class="card-author">Juan Gómez-Jurado</p>
             <p class="card-price">21,90 €</p>
@@ -57,25 +79,28 @@
             <h2>Recomendados</h2>
 
             <article class="card">
+            <img src="img/portada-ciudad-blanca.jpg" alt="Portada de El silencio de la ciudad blanca" class="card-cover">
             <h3 class="card-title"><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
             <p class="card-author">Eva García Sáenz de Urturi</p>
             <p class="card-price">20,90 €</p>
-            <button type="button" class="btn-accion">Añadir a la cesta</button>
+            <button type="button" class="btn-accion" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
             </article>
 
             <article class="card">
-            <h3 class="card-title"><a href="detalle.html">Reina Roja</a></h3>
             <span class="badge">Más vendido</span>
+            <img src="img/portada-reina-roja.jpg" alt="Portada de Reina Roja" class="card-cover">
+            <h3 class="card-title"><a href="detalle.html">Reina Roja</a></h3>
             <p class="card-author">Juan Gómez-Jurado</p>
             <p class="card-price">20,90 €</p>
-            <button type="button" class="btn-accion">Añadir a la cesta</button>
+            <button type="button" class="btn-accion" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
             </article>
 
             <article class="card">
+            <img src="img/portada-chica-nieve.jpg" alt="Portada de La chica de nieve" class="card-cover">
             <h3 class="card-title"><a href="detalle.html">La chica de nieve</a></h3>
             <p class="card-author">Javier Castillo</p>
             <p class="card-price">19,95 €</p>
-            <button type="button" class="btn-accion">Añadir a la cesta</button>
+            <button type="button" class="btn-accion" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
             </article>
         </section>
         </main>
@@ -90,5 +115,42 @@
         </nav>
 
     </div>
+
+    <aside id="menu-drawer" popover class="drawer" aria-label="Menú de navegación">
+        <div class="drawer-header">
+            <p class="brand">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                    <circle cx="12" cy="9.5" r="2" />
+                    <path d="M12 11.5v2.5" />
+                </svg>
+                La Trastienda
+            </p>
+            <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="explorar.html">Explorar catálogo</a></li>
+            <li><a href="novedades.html">Novedades</a></li>
+            <li><a href="carrito.html">Mi cesta</a></li>
+            <li><a href="perfil.html">Mi perfil</a></li>
+        </ul>
+    </aside>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+        <h2 id="titulo-modal-cesta">Libro añadido a la cesta</h2>
+        <p>El título se ha guardado en tu cesta. Puedes ir a tramitar tu pedido o seguir explorando el catálogo.</p>
+        <div class="modal-actions">
+            <a href="carrito.html" class="btn-accion">Ir a la cesta</a>
+            <form method="dialog">
+                <button type="submit" class="btn-secundario">Seguir comprando</button>
+            </form>
+        </div>
+    </dialog>
 </body>
 </html>

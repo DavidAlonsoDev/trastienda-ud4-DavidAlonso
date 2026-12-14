@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reina Roja · La Trastienda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="app-container">
+
+        <header>
+            <a href="index.html" aria-label="Volver al inicio">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 18-6-6 6-6" />
+                </svg>
+            </a>
+            <a href="index.html" class="brand">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                    <circle cx="12" cy="9.5" r="2" />
+                    <path d="M12 11.5v2.5" />
+                </svg>
+                La Trastienda
+            </a>
+            <p>Detalle</p>
+        </header>
+
+        <main>
+            <article class="book-detail">
+                <div class="book-cover-wrap">
+                    <span class="badge badge--featured">Más vendido</span>
+                    <img src="img/portada-reina-roja.jpg" alt="Portada de Reina Roja" class="card-cover">
+                </div>
+
+                <h1>Reina Roja</h1>
+                <p class="book-author">Juan Gómez-Jurado</p>
+                <ul class="book-tags" aria-label="Etiquetas temáticas">
+                    <li>Novela negra</li>
+                    <li>Thriller psicológico</li>
+                    <li>Madrid</li>
+                    <li>Universo Reina Roja</li>
+                    <li>Edición especial</li>
+                </ul>
+                <p class="book-price">20,90 €</p>
+                <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+
+                <section class="book-synopsis">
+                    <h2>Sinopsis</h2>
+                    <p>Antonia Scott es una mujer muy especial. No es policía ni criminalista, nunca ha empuñado un arma ni llevado una placa, y, sin embargo, ha resuelto decenas de crímenes en secreto.</p>
+                    <p>Pero hace tiempo que Antonia no sale de su ático de Lavapiés. Las cosas que ha perdido le importan mucho más que las que esperan ahí fuera. Hasta que Jon Gutiérrez, un inspector vasco a punto de ser expulsado del cuerpo, llama a su puerta para arrastrarla a un caso inquietante.</p>
+                </section>
+
+                <section>
+                    <h2>Ficha técnica</h2>
+                    <ul class="book-specs">
+                        <li><strong>ISBN:</strong> 978-84-666-6441-7</li>
+                        <li><strong>Páginas:</strong> 568 páginas</li>
+                        <li><strong>Editorial:</strong> Ediciones B</li>
+                        <li><strong>Encuadernación:</strong> Tapa dura con sobrecubierta</li>
+                    </ul>
+                </section>
+            </article>
+        </main>
+
+    </div>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+        <h2 id="titulo-modal-cesta">Libro añadido a la cesta</h2>
+        <p>El título se ha guardado en tu cesta. Puedes ir a tramitar tu pedido o seguir explorando el catálogo.</p>
+        <div class="modal-actions">
+            <a href="carrito.html" class="btn-accion">Ir a la cesta</a>
+            <form method="dialog">
+                <button type="submit" class="btn-secundario">Seguir comprando</button>
+            </form>
+        </div>
+    </dialog>
+</body>
+</html>
